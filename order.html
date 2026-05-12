@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Sweets - Sister Sabatha's Sweet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="top-bar">
+        <div id="logo">
+            <h1>&#127852; Sister Sabatha's Sweet Shop</h1>
+      </div>
+        <div id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="order.html" class="active">Order Sweets</a></li>
+                <li><a href="newsletter.html">Newsletter</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+<div class="page-title">
+        <h2>Order Your Sweets</h2>
+    </div>
+<div id="page-wrap">
+        <div class="content-box">
+            <h2>Pick Your Favourites!</h2>
+            <p>Browse our selection below and choose the sweets you'd like to order. Fill in the form and we'll get your order sorted! All orders over €10 qualify for free delivery.</p>
+        </div>
+        <div class="content-box" id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="thankyou.html" method="get">
+                <fieldset>
+                    <legend>Your Details</legend>
+                    <div class="form-group">
+                        <label for="fname">First Name:</label>
+                        <input type="text" id="fname" name="fname" placeholder="Enter your first name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Last Name:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Enter your last name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Delivery Address:</label>
+                        <textarea id="address" name="address" rows="3" placeholder="Enter your delivery address"></textarea>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Choose Your Sweets</legend>
+                    <p class="form-note">Tick the sweets you would like to order. Each bag is 100g &ndash; &euro;1.50 per bag.</p>
+                    <div class="sweets-grid">
+                        <div class="sweet-option">
+                            <input type="checkbox" id="refreshers" name="sweets" value="Refreshers">
+                            <label for="refreshers">Refreshers</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="spacepencils" name="sweets" value="Space Pencils">
+                            <label for="spacepencils">Space Pencils</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="winegums" name="sweets" value="Wine Gums">
+                            <label for="winegums">Wine Gums</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="mallowcakes" name="sweets" value="Mallow Cakes">
+                            <label for="mallowcakes">Mallow Cakes</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="waferbars" name="sweets" value="Wafer Bars">
+                            <label for="waferbars">Wafer Bars</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="dairymilk" name="sweets" value="Dairy Milk">
+                            <label for="dairymilk">Dairy Milk</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="chocfootballs" name="sweets" value="Chocolate Footballs">
+                            <label for="chocfootballs">Chocolate Footballs</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="fizzers" name="sweets" value="Fizzers">
+                            <label for="fizzers">Fizzers</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="pez" name="sweets" value="PEZ">
+                            <label for="pez">PEZ</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="pushpops" name="sweets" value="Push Pops">
+                            <label for="pushpops">Push Pops</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="peardrops" name="sweets" value="Pear Drops">
+                            <label for="peardrops">Pear Drops</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="colaBottles" name="sweets" value="Coca Cola Bottles">
+                            <label for="colaBottles">Coca Cola Bottles</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="choccoins" name="sweets" value="Chocolate Coins">
+                            <label for="choccoins">Chocolate Coins</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="friedeggs" name="sweets" value="Fried Eggs">
+                            <label for="friedeggs">Fried Eggs</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="giantstrawbs" name="sweets" value="Giant Strawbs">
+                            <label for="giantstrawbs">Giant Strawbs</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="jellybeans" name="sweets" value="Jelly Beans">
+                            <label for="jellybeans">Jelly Beans</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="jellyfangs" name="sweets" value="Jelly Fangs">
+                            <label for="jellyfangs">Jelly Fangs</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="jellyrings" name="sweets" value="Jelly Rings">
+                            <label for="jellyrings">Jelly Rings</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="peachrings" name="sweets" value="Peach Rings">
+                            <label for="peachrings">Peach Rings</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="flyingsaucers" name="sweets" value="Flying Saucers">
+                            <label for="flyingsaucers">Flying Saucers</label>
+                        </div>
+                        <div class="sweet-option">
+                            <input type="checkbox" id="toxicwaste" name="sweets" value="Toxic Waste">
+                            <label for="toxicwaste">Toxic Waste &#9888;</label>
+                        </div>
+                    </div>
+              </fieldset>
+                <div class="form-group">
+                    <input type="submit" value="Place My Order!" class="btn submit-btn">
+                    <input type="reset" value="Clear Form" class="btn reset-btn">
+              </div>
+          </form>
+        </div>
+    </div>
+    <div id="bottom-bar">
+        <p>&copy; 2026 Sister Sabatha's Sweet Shop. All rights reserved.</p>
+        <p>7 Wolfe Tone Square, Tubbercurry, Co. Sligo, F91 W3X2&nbsp;|&nbsp; Tel: 087 205 9287</p>
+        <p>
+            <a href="contact.html">Contact Us</a> &nbsp;|&nbsp;
+            <a href="newsletter.html">Newsletter</a>
+        </p>
+    </div>
+</body>
+</html>

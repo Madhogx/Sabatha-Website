@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter - Sister Sabatha's Sweet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="top-bar">
+        <div id="logo">
+            <h1>&#127852; Sister Sabatha's Sweet Shop</h1>
+      </div>
+        <div id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="order.html">Order Sweets</a></li>
+                <li><a href="newsletter.html" class="active">Newsletter</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="page-title">
+        <h2>Newsletter</h2>
+    </div>
+    <div id="page-wrap">
+        <div class="content-box" id="signup">
+            <h2>Sign Up for Our Newsletter!</h2>
+            <p>Sign up to our newsletter and be the first to hear about new sweets, special offers, competitions, and all the latest news from Sister Sabatha's Sweet Shop! We promise we won't spam you - just the good stuff!</p>
+            <form action="thankyou.html" method="get" id="newsletter-form">
+                <div class="form-group">
+                    <label for="nl-name">Your Name:</label>
+                    <input type="text" id="nl-name" name="nl-name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="nl-email">Email Address:</label>
+                    <input type="email" id="nl-email" name="nl-email" placeholder="Enter your email address" required>
+                </div>
+                <div class="form-group">
+                    <label>What are you interested in? (tick all that apply)</label>
+                    <div class="checkbox-group">
+                        <div><input type="checkbox" id="int-offers" name="interests" value="offers">
+                        <label for="int-offers">Special Offers &amp; Discounts</label></div>
+                        <div><input type="checkbox" id="int-new" name="interests" value="new">
+                        <label for="int-new">New Products</label></div>
+                        <div><input type="checkbox" id="int-events" name="interests" value="events">
+                        <label for="int-events">Events &amp; Competitions</label></div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="submit" value="Subscribe!" class="btn submit-btn">
+                </div>
+            </form>
+        </div>
+        <div class="content-box" id="news">
+            <h2>Latest News</h2>
+            <div class="news-article">
+                <p class="news-date">May 2026</p>
+                <h3>Movie Night in St. Bridgid's Hall!</h3>
+                <img src="stbrigids.jpg" alt="Movie Night" class="news-img" width="340" height="226">
+                <p>On the 16th of May, St. Brigid's Hall is screening Fantastic Mr. Fox and Paranorman, at 6pm and 8pm respectively.</p>
+				<p>Tickets will cost €10 per adult and €7 per child, with free admission for under 4s. </p>
+            </div>
+            <hr>
+            <div class="news-article">
+                <p class="news-date">April 2026</p>
+                <h3>Tubbercurry Girls Win All Ireland Irish Dancing Competition!</h3>
+                <img src="girls.jpg" alt="Irish Dancing" class="news-img" width="340" height="227">
+                <p>Congratulations to the 6th class girls from Holy Family N.S. for winning the all Ireland Irish Dancing Competition!&nbsp;&nbsp;</p>
+                <p>We will put up a temporary plaque in the shop to honour their accomplishment and offer them a free goodie bag.</p>
+            </div>
+            <hr>
+            <div class="news-article">
+                <p class="news-date">March 2026</p>
+                <h3>Sister Sabatha's Sweet Shop Wins "Best Connacht Sweet Shop" Award!&nbsp;</h3>
+                <img src="prize.jpg" alt="Award" class="news-img" width="340" height="174">
+              <p>We are proud to announce that our shop is this years winner of the "Best Connacht Sweet Shop" award!&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </p>
+                <p>Thank you to all our patrons throughout the years for making this happen.</p>
+            </div>
+        </div>
+    </div>
+    <div id="bottom-bar">
+        <p>&copy; 2026 Sister Sabatha's Sweet Shop. All rights reserved.</p>
+        <p>7 Wolfe Tone Square, Tubbercurry, Co. Sligo, F91 W3X2 |&nbsp; Tel: 087 205 9287</p>
+        <p>
+            <a href="contact.html">Contact Us</a> &nbsp;|&nbsp;
+            <a href="newsletter.html">Newsletter</a>
+        </p>
+    </div>
+</body>
+</html>

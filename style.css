@@ -1,0 +1,433 @@
+body {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: rgb(50, 50, 50);
+    background-color: rgb(255, 245, 248);
+    background-image: url(images/bg-pattern.png);
+    background-repeat: repeat;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+h1 {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 26px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    margin: 0px;
+    padding: 0px;
+}
+h2 {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(180, 30, 70);
+    text-align: center;
+    margin-bottom: 14px;
+    margin-top: 0px;
+}
+h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    color: rgb(180, 30, 70);
+    text-align: center;
+    margin-bottom: 6px;
+}
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    margin-top: 0px;
+    text-align: center;
+}
+a {
+    color: rgb(180, 30, 70);
+    text-decoration: none;
+}
+a:link    { color: rgb(180, 30, 70); }
+a:visited { color: rgb(140, 20, 55); }
+a:hover   { color: rgb(220, 60, 100); text-decoration: underline; }
+a:active  { color: rgb(255, 50, 80); }
+#top-bar {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: rgb(210, 50, 90);
+    background-image: url(images/header-bg.jpg);
+    background-repeat: no-repeat;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(155, 15, 50);
+    padding: 10px 20px;
+}
+#top-bar::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+#logo { float: left; }
+#main-nav {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+}
+#main-nav ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+#main-nav ul li { display: inline-block; margin-left: 4px; }
+#main-nav ul li a {
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: rgb(178, 28, 62);
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-style: solid;
+    border-color: rgb(130, 8, 38);
+    text-decoration: none;
+}
+#main-nav ul li a:hover {
+    background-color: rgb(255, 205, 40);
+    color: rgb(50, 50, 50);
+    text-decoration: none;
+}
+.active {
+    background-color: rgb(255, 205, 40);
+    color: rgb(50, 50, 50);
+}
+#main-nav a::after {
+    content: "";
+    display: block;
+    background-color: rgb(255, 205, 40);
+}
+#welcome-banner {
+    position: relative;
+    background-color: rgb(255, 210, 225);
+    background-image: url(images/hero-bg.jpg);
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 80px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(210, 50, 90);
+}
+#welcome-banner h2 {
+    font-size: 30px;
+    color: rgb(155, 15, 50);
+    text-shadow: 1px 1px 2px rgb(255, 255, 255);
+}
+#welcome-banner p { font-size: 16px; margin-bottom: 18px; }
+.page-title {
+    background-color: rgb(210, 50, 90);
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 80px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(155, 15, 50);
+}
+.page-title h2 {
+    color: rgb(255, 255, 255);
+    font-size: 26px;
+    text-shadow: 1px 1px 3px rgb(0, 0, 0);
+}
+#page-wrap {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+.content-box {
+    position: static;
+    background-color: rgb(255, 255, 255);
+    padding: 24px 26px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-style: solid;
+    border-color: rgb(220, 180, 195);
+    text-align: center;
+}
+.btn {
+    color: rgb(255, 255, 255);
+    background-color: rgb(210, 50, 90);
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-style: solid;
+    border-color: rgb(155, 15, 50);
+    text-decoration: none;
+}
+.btn:hover {
+    background-color: rgb(155, 15, 50);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.submit-btn {
+    background-color: rgb(30, 138, 68);
+    border-color: rgb(10, 98, 44);
+}
+.submit-btn:hover { background-color: rgb(10, 98, 44); }
+.reset-btn {
+    background-color: rgb(138, 132, 135);
+    border-color: rgb(98, 92, 95);
+    margin-left: 8px;
+}
+.card-row { text-align: center; padding-top: 10px; }
+.card {
+    display: inline-block;
+    background-color: rgb(248, 242, 245);
+    border-style: solid;
+    border-color: rgb(228, 182, 198);
+    padding: 14px;
+    margin: 8px;
+    text-align: center;
+    width: 250px;
+    vertical-align: top;
+}
+.card:hover { border-color: rgb(210, 50, 90); }
+.card-img {
+    width: 220px;
+    border-style: solid;
+    border-color: rgb(200, 160, 175);
+    margin-bottom: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+table {
+    margin-top: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    border-style: solid;
+    border-color: rgb(200, 165, 180);
+}
+table th {
+    background-color: rgb(210, 50, 90);
+    color: rgb(255, 255, 255);
+    padding: 8px 10px;
+    text-align: left;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    border-style: solid;
+    border-color: rgb(155, 15, 50);
+}
+table td {
+    padding: 7px 10px;
+    font-size: 14px;
+    text-align: left;
+    border-style: solid;
+    border-color: rgb(210, 180, 193);
+}
+.sale { color: rgb(190, 0, 0); font-weight: bold; }
+.hours-table td { border-style: none; padding: 5px 10px; }
+.about-img {
+    float: left;
+    width: 220px;
+    height: 220px;
+    margin-right: 22px;
+    margin-bottom: 12px;
+    border-style: solid;
+    border-color: rgb(210, 50, 90);
+}
+.about-row {
+    text-align: left;
+}
+.about-row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.about-text { text-align: left; }
+.job-title {
+    color: rgb(210, 50, 90);
+    font-style: italic;
+    font-size: 13px;
+    text-align: center;
+}
+.info-row { text-align: center; }
+.info-row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.info-box {
+    display: inline-block;
+    background-color: rgb(245, 240, 243);
+    padding: 18px;
+    margin-right: 16px;
+    margin-bottom: 14px;
+    width: 240px;
+    text-align: left;
+    vertical-align: top;
+    border-left-style: solid;
+    border-left-color: rgb(210, 50, 90);
+}
+fieldset {
+    border-style: solid;
+    border-color: rgb(220, 175, 190);
+    padding: 18px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+legend {
+    color: rgb(180, 30, 70);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 0px 6px;
+}
+.form-group { margin-bottom: 14px; }
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: rgb(50, 50, 50);
+    margin-bottom: 4px;
+    text-align: left;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 6px 8px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    border-style: solid;
+    border-color: rgb(180, 145, 160);
+    background-color: rgb(255, 252, 254);
+    color: rgb(50, 50, 50);
+    width: 400px;
+}
+.form-note {
+    font-style: italic;
+    font-size: 13px;
+    color: rgb(110, 85, 95);
+    margin-bottom: 10px;
+    text-align: left;
+}
+#newsletter-form {
+    width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 24px 30px;
+    background-color: rgb(255, 245, 248);
+    border-style: solid;
+    border-color: rgb(210, 50, 90);
+    text-align: left;
+}
+.checkbox-group {
+    margin-top: 6px;
+    padding-left: 4px;
+}
+.checkbox-group div {
+    margin-bottom: 6px;
+}
+.checkbox-group label {
+    font-weight: normal;
+    margin-left: 6px;
+}
+.sweets-grid { text-align: left; }
+.sweet-option {
+    display: inline-block;
+    background-color: rgb(248, 242, 245);
+    border-style: solid;
+    border-color: rgb(215, 182, 196);
+    padding: 5px 9px;
+    margin-right: 5px;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+.sweet-option:hover {
+    background-color: rgb(255, 213, 226);
+    border-color: rgb(210, 50, 90);
+}
+#offers-box {
+    background-color: rgb(255, 248, 222);
+    border-style: solid;
+    border-color: rgb(238, 192, 46);
+    padding: 24px 26px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+#media-box {
+    position: static;
+    background-color: rgb(255, 255, 255);
+    padding: 24px 26px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-style: solid;
+    border-color: rgb(220, 180, 195);
+    text-align: center;
+}
+.news-article {
+    margin: 18px 0px;
+    padding-bottom: 18px;
+    text-align: center;
+    border-bottom-style: dashed;
+    border-bottom-color: rgb(218, 172, 188);
+}
+.news-article::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.news-date {
+    color: rgb(138, 102, 116);
+    font-style: italic;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+.news-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 12px;
+    border-style: solid;
+    border-color: rgb(210, 172, 185);
+}
+hr {
+    border-top-style: dashed;
+    border-top-color: rgb(218, 172, 188);
+    margin: 22px 0px;
+}
+.feature-list {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    text-align: left;
+}
+.feature-list li {
+    padding: 7px 4px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(238, 200, 213);
+    font-size: 15px;
+    color: rgb(50, 50, 50);
+}
+#bottom-bar {
+    background-color: rgb(155, 15, 50);
+    text-align: center;
+    padding: 18px 20px;
+    margin-top: 26px;
+    border-top-style: solid;
+    border-top-color: rgb(115, 5, 32);
+}
+#bottom-bar p {
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    margin-bottom: 4px;
+    text-align: center;
+}
+#bottom-bar a { color: rgb(255, 208, 42); }
+#bottom-bar a:hover { color: rgb(255, 255, 255); }
